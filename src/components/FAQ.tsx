@@ -30,8 +30,8 @@ export function FAQ() {
             </Reveal>
             <Reveal delay={0.14}>
               <p className="mt-6 text-[15px] leading-[1.68] text-[#B2A9BF] max-w-[36ch]">
-                Everything you need to know about our services, the ₹20,000 monthly plan, Meta Ads
-                spend, and working with UppixMedia.
+                Everything you need to know about our services, plans starting from ₹20,000/month
+                onwards, Meta Ads spend, and working with UppixMedia.
               </p>
             </Reveal>
           </div>

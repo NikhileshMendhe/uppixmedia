@@ -26,7 +26,7 @@ export function App() {
   }
 
   const quickWaUrl = getWhatsAppUrl(
-    'Hi UppixMedia! I would like to learn more about your digital marketing services and ₹20,000/month plan.',
+    'Hi UppixMedia! I would like to learn more about your digital marketing services starting from ₹20,000/month onwards.',
   )
 
   return (
@@ -56,7 +56,7 @@ export function App() {
         {/* Section 8: Our Work / Portfolio */}
         <Portfolio onOpenInquiry={handleOpenInquiry} />
 
-        {/* Section 9: Pricing (₹20,000 / month) */}
+        {/* Section 9: Pricing (Starting ₹20,000+ / month) */}
         <Pricing onOpenInquiry={handleOpenInquiry} />
 
         {/* Section 10: Testimonials (Placeholders Only) */}

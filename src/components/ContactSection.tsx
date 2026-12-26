@@ -1,5 +1,5 @@
 import { FormEvent, useState } from 'react'
-import { ArrowUpRight, CheckCircle2, Copy, Mail, MapPin, MessageCircle, Phone } from 'lucide-react'
+import { ArrowUpRight, CheckCircle2, Copy, Instagram, Mail, MapPin, MessageCircle, Phone } from 'lucide-react'
 import { SITE_CONFIG, getWhatsAppUrl } from '../data/siteData'
 import { Reveal, SectionLabel } from './MotionPrimitives'
 
@@ -17,12 +17,12 @@ const INITIAL_FORM: FormState = {
   business: '',
   phone: '',
   email: '',
-  service: 'Digital Growth Plan (₹20,000 / month)',
+  service: 'Digital Growth Plan (Starting ₹20,000 / month)',
   message: '',
 }
 
 const SERVICE_OPTIONS = [
-  'Digital Growth Plan (₹20,000 / month)',
+  'Digital Growth Plan (Starting ₹20,000 / month)',
   'Social Media Management',
   'Meta Ads & Paid Marketing',
   'Video Editing & Reels',
@@ -195,16 +195,39 @@ export function ContactSection() {
                   </a>
                 </div>
 
-                <div className="flex items-start gap-3">
-                  <span className="mt-0.5 inline-flex items-center justify-center w-9 h-9 bg-white/15 border border-white/25 text-white shrink-0">
-                    <MapPin className="w-4 h-4" />
-                  </span>
-                  <div>
-                    <p className="text-[10px] font-bold tracking-[0.2em] uppercase text-white/75">
-                      Visit Our Studio
-                    </p>
-                    <p className="mt-1 font-semibold text-white">{SITE_CONFIG.location}</p>
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                  <div className="flex items-start gap-3">
+                    <span className="mt-0.5 inline-flex items-center justify-center w-9 h-9 bg-white/15 border border-white/25 text-white shrink-0">
+                      <MapPin className="w-4 h-4" />
+                    </span>
+                    <div>
+                      <p className="text-[10px] font-bold tracking-[0.2em] uppercase text-white/75">
+                        Visit Our Studio
+                      </p>
+                      <p className="mt-1 font-semibold text-white">{SITE_CONFIG.location}</p>
+                    </div>
                   </div>
+
+                  {SITE_CONFIG.instagramUrl && (
+                    <a
+                      href={SITE_CONFIG.instagramUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex items-start gap-3 group"
+                    >
+                      <span className="mt-0.5 inline-flex items-center justify-center w-9 h-9 bg-white/15 border border-white/25 text-white shrink-0 group-hover:bg-white group-hover:text-[#3B0A75] transition-colors">
+                        <Instagram className="w-4 h-4" />
+                      </span>
+                      <div>
+                        <p className="text-[10px] font-bold tracking-[0.2em] uppercase text-white/75">
+                          Instagram
+                        </p>
+                        <p className="mt-1 font-semibold text-white group-hover:underline">
+                          {SITE_CONFIG.instagramLabel}
+                        </p>
+                      </div>
+                    </a>
+                  )}
                 </div>
               </div>
             </Reveal>

@@ -183,10 +183,10 @@ export function Hero({ onOpenInquiry }: HeroProps) {
                 <span className="h-2 w-2 bg-brand-gradient shrink-0" aria-hidden="true" />
                 <div className="leading-tight">
                   <p className="text-[10px] tracking-[0.18em] uppercase text-[#B2A9BF]">
-                    Monthly Growth Plan
+                    Plans Starting From
                   </p>
                   <p className="font-display text-sm font-bold text-[#FAF8FC] tabular-nums">
-                    ₹20,000 / mo
+                    ₹20,000+ / mo
                   </p>
                 </div>
               </motion.div>

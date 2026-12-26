@@ -27,12 +27,10 @@ export const SITE_CONFIG = {
   emailDisplay: 'uppixservices@gmail.com',
   emailHref: 'mailto:uppixservices@gmail.com',
   whatsappNumber: '917385616376',
-  instagramUrl: '',
-  instagramLabel: '[ADD INSTAGRAM URL]',
+  instagramUrl: 'https://www.instagram.com/uppixmedia?knvt=ZDNlZDc0MzIxNw==',
+  instagramLabel: '@uppixmedia',
   facebookUrl: '',
   facebookLabel: '[ADD FACEBOOK URL]',
-  linkedinUrl: '',
-  linkedinLabel: '[ADD LINKEDIN URL]',
 
   media: {
     heroVisual,
@@ -336,10 +334,12 @@ export const PORTFOLIO_FILTERS = ['All', 'Social Media', 'Video & Reels', 'Brand
 
 export const PRICING_PLAN = {
   name: 'UppixMedia Digital Growth Plan',
+  priceLabel: 'Starting From',
   price: '₹20,000',
-  period: '/ MONTH',
+  period: '/ MONTH ONWARDS',
+  note: 'Plans start from ₹20,000/month onwards and are tailored to your brand’s deliverables and growth goals.',
   description:
-    'Your complete digital marketing solution to build a powerful online presence and grow your business.',
+    'Your complete digital marketing solution starting from ₹20,000/month onwards to build a powerful online presence and grow your business.',
   features: [
     'Social media account management',
     'Monthly content strategy',
@@ -409,9 +409,9 @@ export const FAQS: FaqItem[] = [
       'UppixMedia offers end-to-end digital marketing and creative solutions including Social Media Management, Meta Ads & Paid Marketing, Video Editing & Reels, Graphic Design & Creative Content, Content Strategy & Planning, and Brand Building & Digital Presence.',
   },
   {
-    question: 'What is included in the ₹20,000 monthly plan?',
+    question: 'What is included in plans starting from ₹20,000/month?',
     answer:
-      'The UppixMedia Digital Growth Plan covers social media account management (Instagram & Facebook), monthly content strategy, post designs, Instagram stories, reels and video editing, Meta Ads setup and management, audience research, ad performance monitoring, content calendar planning, brand communication, and monthly performance reporting. Exact deliverable quantities and posting frequency are finalized based on your brand’s requirements.',
+      'Our UppixMedia Digital Growth Plan starts from ₹20,000/month onwards and covers social media account management (Instagram & Facebook), monthly content strategy, post designs, Instagram stories, reels and video editing, Meta Ads setup and management, audience research, ad performance monitoring, content calendar planning, brand communication, and monthly performance reporting. Exact deliverable quantities, posting frequency, and final pricing scale based on your brand’s requirements.',
   },
   {
     question: 'Do you manage Instagram and Facebook accounts?',
@@ -426,7 +426,7 @@ export const FAQS: FaqItem[] = [
   {
     question: 'Is the Meta Ads budget included in the monthly package?',
     answer:
-      'No. The ₹20,000 monthly fee covers our strategy, creative direction, campaign setup, audience targeting, and ongoing ad management. The advertising spend paid directly to Meta platforms (Facebook & Instagram), along with professional shoots, influencer fees, and third-party costs, is separate unless explicitly agreed in the proposal.',
+      'No. Our monthly plans (starting from ₹20,000/month onwards) cover our strategy, creative direction, campaign setup, audience targeting, and ongoing ad management. The advertising spend paid directly to Meta platforms (Facebook & Instagram), along with professional shoots, influencer fees, and third-party costs, is separate unless explicitly agreed in the proposal.',
   },
   {
     question: 'How do we get started?',

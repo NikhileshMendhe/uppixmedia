@@ -1,4 +1,4 @@
-import { ArrowUpRight, Mail, MapPin, Phone } from 'lucide-react'
+import { ArrowUpRight, Instagram, Mail, MapPin, Phone } from 'lucide-react'
 import { NAV_LINKS, SITE_CONFIG } from '../data/siteData'
 import { BrandLogo } from './BrandLogo'
 
@@ -12,9 +12,20 @@ const FOOTER_SERVICES = [
 
 export function Footer() {
   const socials = [
-    { label: 'Instagram', url: SITE_CONFIG.instagramUrl, placeholder: SITE_CONFIG.instagramLabel },
-    { label: 'Facebook', url: SITE_CONFIG.facebookUrl, placeholder: SITE_CONFIG.facebookLabel },
-    { label: 'LinkedIn', url: SITE_CONFIG.linkedinUrl, placeholder: SITE_CONFIG.linkedinLabel },
+    {
+      label: 'Instagram',
+      handle: SITE_CONFIG.instagramLabel,
+      url: SITE_CONFIG.instagramUrl,
+      placeholder: SITE_CONFIG.instagramLabel,
+      isInstagram: true,
+    },
+    {
+      label: 'Facebook',
+      handle: '',
+      url: SITE_CONFIG.facebookUrl,
+      placeholder: SITE_CONFIG.facebookLabel,
+      isInstagram: false,
+    },
   ]
 
   return (
@@ -104,7 +115,7 @@ export function Footer() {
               </ul>
             </div>
 
-            <div className="pt-4 border-t border-[#FAF8FC]/10 space-y-2">
+            <div className="pt-4 border-t border-[#FAF8FC]/10 space-y-2.5">
               {socials.map((social) =>
                 social.url ? (
                   <a
@@ -112,10 +123,18 @@ export function Footer() {
                     href={social.url}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex items-center justify-between text-[13px] text-[#B2A9BF] hover:text-[#F04DB8] transition-colors"
+                    className="flex items-center justify-between gap-3 text-[13px] text-[#FAF8FC] hover:text-[#F04DB8] transition-colors group"
                   >
-                    <span>{social.label}</span>
-                    <ArrowUpRight className="w-3.5 h-3.5" />
+                    <span className="inline-flex items-center gap-2">
+                      {social.isInstagram && (
+                        <Instagram className="w-4 h-4 text-[#D91E9F] group-hover:text-[#F04DB8] shrink-0" />
+                      )}
+                      <span>
+                        {social.label}
+                        {social.handle ? ` (${social.handle})` : ''}
+                      </span>
+                    </span>
+                    <ArrowUpRight className="w-3.5 h-3.5 shrink-0" />
                   </a>
                 ) : (
                   <div

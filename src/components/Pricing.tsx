@@ -8,7 +8,7 @@ interface PricingProps {
 
 export function Pricing({ onOpenInquiry }: PricingProps) {
   const waHref = getWhatsAppUrl(
-    'Hi UppixMedia! I am interested in the UppixMedia Digital Growth Plan (₹20,000/month). Let’s discuss how we can get started.',
+    'Hi UppixMedia! I am interested in the UppixMedia Digital Growth Plan (starting from ₹20,000/month onwards). Let’s discuss how we can get started.',
   )
 
   return (
@@ -20,11 +20,11 @@ export function Pricing({ onOpenInquiry }: PricingProps) {
         {/* Header */}
         <div className="max-w-3xl mx-auto text-center mb-14 lg:mb-20">
           <Reveal>
-            <SectionLabel tone="dark">Our Monthly Plan</SectionLabel>
+            <SectionLabel tone="dark">Starting Plans</SectionLabel>
           </Reveal>
           <Reveal delay={0.08}>
             <h2 className="mt-6 font-display font-extrabold text-[clamp(2.25rem,5vw,4.35rem)] leading-[1.03] tracking-[-0.035em] text-[#FAF8FC]">
-              Everything Your Brand Needs. One Powerful Plan.
+              Everything Your Brand Needs. Starting at ₹20,000.
             </h2>
           </Reveal>
         </div>
@@ -56,17 +56,21 @@ export function Pricing({ onOpenInquiry }: PricingProps) {
 
                   {/* Dominant Price Block */}
                   <div className="mt-9 pt-8 border-t border-[#FAF8FC]/12">
-                    <p className="text-[11px] font-semibold tracking-[0.2em] uppercase text-[#B2A9BF] mb-2">
-                      Monthly Investment
+                    <p className="text-[11px] font-semibold tracking-[0.2em] uppercase text-[#F04DB8] mb-2">
+                      {PRICING_PLAN.priceLabel}
                     </p>
                     <div className="flex items-baseline gap-2.5 flex-wrap">
                       <span className="font-display text-[clamp(2.9rem,5vw,4.4rem)] font-extrabold leading-none tracking-[-0.04em] text-brand-gradient tabular-nums">
                         {PRICING_PLAN.price}
+                        <span>+</span>
                       </span>
-                      <span className="text-[13px] font-semibold tracking-[0.14em] uppercase text-[#FAF8FC]/80">
+                      <span className="text-[12px] sm:text-[13px] font-semibold tracking-[0.14em] uppercase text-[#FAF8FC]/85">
                         {PRICING_PLAN.period}
                       </span>
                     </div>
+                    <p className="mt-3 text-[13px] leading-[1.55] text-[#B2A9BF]">
+                      {PRICING_PLAN.note}
+                    </p>
                   </div>
                 </div>
 
@@ -74,7 +78,7 @@ export function Pricing({ onOpenInquiry }: PricingProps) {
                 <div className="mt-10 space-y-3">
                   <button
                     type="button"
-                    onClick={() => onOpenInquiry('Digital Growth Plan — ₹20,000/month')}
+                    onClick={() => onOpenInquiry('Digital Growth Plan — Starting ₹20,000/month')}
                     className="w-full inline-flex items-center justify-between bg-brand-gradient bg-brand-gradient-hover text-white px-6 py-4 text-[14px] font-bold tracking-[0.01em] shadow-[0_12px_30px_-8px_rgba(217,30,159,0.55)] transition-all duration-300 cursor-pointer group"
                   >
                     <span>Get Started With UppixMedia</span>

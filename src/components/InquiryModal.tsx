@@ -247,7 +247,7 @@ export function InquiryModal({ open, contextLabel = 'General Inquiry', onClose }
 
             <div className="mt-10 pt-6 border-t border-[#FAF8FC]/10 flex items-center justify-between text-[11px] tracking-[0.14em] uppercase text-[#B2A9BF]">
               <span>+91 7385616376</span>
-              <span>₹20,000 / mo Plan</span>
+              <span>Starting ₹20,000+ / mo</span>
             </div>
           </motion.div>
         </motion.div>

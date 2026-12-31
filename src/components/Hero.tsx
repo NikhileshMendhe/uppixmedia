@@ -1,14 +1,15 @@
 import { useRef } from 'react'
 import { motion, useScroll, useTransform } from 'framer-motion'
-import { ArrowDownRight, ArrowUpRight } from 'lucide-react'
+import { ArrowDownRight, ArrowUpRight, Download, FileText } from 'lucide-react'
 import { SITE_CONFIG } from '../data/siteData'
 import { EASE_EDITORIAL, TextMaskReveal } from './MotionPrimitives'
 
 interface HeroProps {
   onOpenInquiry: (source?: string) => void
+  onOpenProfilePdf: () => void
 }
 
-export function Hero({ onOpenInquiry }: HeroProps) {
+export function Hero({ onOpenInquiry, onOpenProfilePdf }: HeroProps) {
   const sectionRef = useRef<HTMLElement>(null)
   const { scrollYProgress } = useScroll({
     target: sectionRef,
@@ -91,7 +92,7 @@ export function Hero({ onOpenInquiry }: HeroProps) {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.75, delay: 0.54, ease: EASE_EDITORIAL }}
-              className="mt-10 flex flex-col sm:flex-row sm:items-center gap-4 w-full sm:w-auto"
+              className="mt-10 flex flex-col sm:flex-row sm:flex-wrap sm:items-center gap-4 w-full sm:w-auto"
             >
               <button
                 type="button"
@@ -102,11 +103,20 @@ export function Hero({ onOpenInquiry }: HeroProps) {
                 <ArrowUpRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
               </button>
 
+              <button
+                type="button"
+                onClick={onOpenProfilePdf}
+                className="inline-flex items-center justify-center gap-2.5 border border-[#D91E9F]/55 bg-[#150E20]/80 text-[#FAF8FC] px-6 py-4 text-[14px] font-semibold hover:border-[#F04DB8] hover:text-[#F04DB8] transition-all duration-300 cursor-pointer"
+              >
+                <FileText className="w-4 h-4 text-[#F04DB8]" />
+                <span>View Agency Profile</span>
+              </button>
+
               <a
                 href="#services"
-                className="inline-flex items-center justify-center gap-2.5 border border-[#FAF8FC]/22 text-[#FAF8FC] px-7 py-4 text-[14px] font-medium hover:border-[#F04DB8] hover:text-[#F04DB8] transition-all duration-300 group"
+                className="inline-flex items-center justify-center gap-2 text-[#B2A9BF] px-2 py-2 sm:py-4 text-[14px] font-medium hover:text-[#FAF8FC] transition-all duration-300 group"
               >
-                <span>Explore Our Services</span>
+                <span>Explore Services</span>
                 <ArrowDownRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:translate-y-0.5" />
               </a>
             </motion.div>
@@ -116,14 +126,19 @@ export function Hero({ onOpenInquiry }: HeroProps) {
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               transition={{ duration: 0.8, delay: 0.68, ease: EASE_EDITORIAL }}
-              className="mt-10 pt-6 border-t border-[#FAF8FC]/12 w-full max-w-lg flex flex-wrap items-center justify-between gap-4"
+              className="mt-10 pt-6 border-t border-[#FAF8FC]/12 w-full max-w-xl flex flex-wrap items-center justify-between gap-4"
             >
               <p className="text-[12px] sm:text-[13px] font-medium tracking-[0.14em] uppercase text-[#FAF8FC]/88">
                 Strategy. Creativity. Performance.
               </p>
-              <span className="text-[11px] tracking-[0.16em] uppercase text-[#B2A9BF]">
-                Amravati, India
-              </span>
+              <a
+                href={SITE_CONFIG.agencyProfilePdf.url}
+                download={SITE_CONFIG.agencyProfilePdf.fileName}
+                className="inline-flex items-center gap-1.5 text-[11px] font-semibold tracking-[0.16em] uppercase text-[#F04DB8] hover:text-[#FAF8FC] transition-colors"
+              >
+                <Download className="w-3.5 h-3.5" />
+                <span>Download PDF ({SITE_CONFIG.agencyProfilePdf.meta})</span>
+              </a>
             </motion.div>
           </div>
 

@@ -7,7 +7,7 @@ import {
   Sparkles,
   Target,
 } from 'lucide-react'
-import { SERVICES, ServiceItem } from '../data/siteData'
+import { PRINTING_AND_BRANDING_ITEMS, SERVICES, ServiceItem } from '../data/siteData'
 import { Reveal, SectionLabel } from './MotionPrimitives'
 
 const ICON_MAP: Record<ServiceItem['icon'], typeof Share2> = {
@@ -121,6 +121,35 @@ export function Services({ onSelectService }: ServicesProps) {
             )
           })}
         </div>
+        {/* Pillar 04 from Agency Profile PDF: Printing & Outdoor Branding */}
+        <Reveal delay={0.12} className="mt-10">
+          <div className="border border-[#FAF8FC]/14 bg-[#150E20] p-7 sm:p-9 lg:p-10 flex flex-col lg:flex-row lg:items-center justify-between gap-8">
+            <div className="max-w-md">
+              <p className="text-[10px] font-semibold tracking-[0.2em] uppercase text-[#F04DB8]">
+                Beyond the Screen
+              </p>
+              <h3 className="mt-2 font-display text-2xl sm:text-[26px] font-bold tracking-[-0.02em] text-[#FAF8FC]">
+                Printing &amp; Offline Branding
+              </h3>
+              <p className="mt-2.5 text-[14px] leading-[1.6] text-[#B2A9BF]">
+                We carry your identity into print and outdoor materials so customers recognize
+                your brand both online and in the real world.
+              </p>
+            </div>
+
+            <div className="flex-1 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+              {PRINTING_AND_BRANDING_ITEMS.map((item) => (
+                <div
+                  key={item}
+                  className="flex items-center gap-2.5 border border-[#FAF8FC]/12 bg-[#0D0814]/65 px-4 py-3 text-[13px] font-medium text-[#FAF8FC]/90"
+                >
+                  <span className="h-1.5 w-1.5 bg-[#D91E9F] shrink-0" aria-hidden="true" />
+                  <span>{item}</span>
+                </div>
+              ))}
+            </div>
+          </div>
+        </Reveal>
       </div>
     </section>
   )

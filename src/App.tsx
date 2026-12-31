@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { MessageCircle } from 'lucide-react'
 import { Navbar } from './components/Navbar'
 import { Hero } from './components/Hero'
+import { AgencyProfileSection } from './components/AgencyProfileSection'
 import { TrustIntro } from './components/TrustIntro'
 import { About } from './components/About'
 import { Services } from './components/Services'
@@ -14,11 +15,13 @@ import { FAQ } from './components/FAQ'
 import { ContactSection } from './components/ContactSection'
 import { Footer } from './components/Footer'
 import { InquiryModal } from './components/InquiryModal'
+import { PdfPreviewModal } from './components/PdfPreviewModal'
 import { getWhatsAppUrl } from './data/siteData'
 
 export function App() {
   const [modalOpen, setModalOpen] = useState(false)
   const [modalContext, setModalContext] = useState('General Inquiry')
+  const [pdfOpen, setPdfOpen] = useState(false)
 
   const handleOpenInquiry = (source = 'General Inquiry') => {
     setModalContext(source)
@@ -36,7 +39,13 @@ export function App() {
 
       <main>
         {/* Section 2: Hero Section */}
-        <Hero onOpenInquiry={handleOpenInquiry} />
+        <Hero
+          onOpenInquiry={handleOpenInquiry}
+          onOpenProfilePdf={() => setPdfOpen(true)}
+        />
+
+        {/* Featured Right at Start: Client Agency Profile PDF & Track Record */}
+        <AgencyProfileSection onOpenProfilePdf={() => setPdfOpen(true)} />
 
         {/* Section 3: Trust / Introduction + Marquee */}
         <TrustIntro />
@@ -78,6 +87,9 @@ export function App() {
         contextLabel={modalContext}
         onClose={() => setModalOpen(false)}
       />
+
+      {/* Agency Profile PDF Preview Modal */}
+      <PdfPreviewModal open={pdfOpen} onClose={() => setPdfOpen(false)} />
 
       {/* Minimal Floating WhatsApp Action */}
       {quickWaUrl ? (

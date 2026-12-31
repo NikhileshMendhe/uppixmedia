@@ -1,4 +1,4 @@
-import { DIFFERENTIATORS } from '../data/siteData'
+import { COMMITMENT_STATEMENT, DIFFERENTIATORS } from '../data/siteData'
 import { Reveal, SectionLabel } from './MotionPrimitives'
 
 export function WhyChooseUs() {
@@ -32,6 +32,20 @@ export function WhyChooseUs() {
                 </p>
                 <p className="mt-2.5 font-display text-[19px] font-semibold leading-[1.35]">
                   &ldquo;We Don&apos;t Just Market Brands. We Make Them Impossible to Ignore.&rdquo;
+                </p>
+              </div>
+            </Reveal>
+
+            <Reveal delay={0.28}>
+              <div className="mt-6 bg-[#F1ECF6] text-[#140B21] p-7 border border-[#3B0A75]/14">
+                <p className="text-[11px] font-semibold tracking-[0.2em] uppercase text-[#8B239E]">
+                  {COMMITMENT_STATEMENT.heading}
+                </p>
+                <p className="mt-3 text-[14px] leading-[1.68] text-[#433952]">
+                  {COMMITMENT_STATEMENT.paragraphOne}
+                </p>
+                <p className="mt-3 text-[14px] font-medium leading-[1.62] text-[#3B0A75]">
+                  {COMMITMENT_STATEMENT.paragraphTwo}
                 </p>
               </div>
             </Reveal>

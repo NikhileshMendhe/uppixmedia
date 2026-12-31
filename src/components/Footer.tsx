@@ -1,4 +1,4 @@
-import { ArrowUpRight, Instagram, Mail, MapPin, Phone } from 'lucide-react'
+import { ArrowUpRight, Download, Instagram, Mail, MapPin, Phone } from 'lucide-react'
 import { NAV_LINKS, SITE_CONFIG } from '../data/siteData'
 import { BrandLogo } from './BrandLogo'
 
@@ -43,6 +43,14 @@ export function Footer() {
             <p className="mt-5 text-[12px] tracking-[0.1em] text-[#FAF8FC]/80">
               {SITE_CONFIG.locationShort}
             </p>
+            <a
+              href={SITE_CONFIG.agencyProfilePdf.url}
+              download={SITE_CONFIG.agencyProfilePdf.fileName}
+              className="mt-6 inline-flex items-center gap-2 border border-[#FAF8FC]/20 px-4 py-2.5 text-[12px] font-semibold text-[#FAF8FC] hover:border-[#F04DB8] hover:text-[#F04DB8] transition-colors"
+            >
+              <Download className="w-3.5 h-3.5 text-[#D91E9F]" />
+              <span>Agency Profile PDF</span>
+            </a>
           </div>
 
           {/* Quick Links */}

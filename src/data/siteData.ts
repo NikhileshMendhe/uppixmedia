@@ -32,6 +32,15 @@ export const SITE_CONFIG = {
   facebookUrl: '',
   facebookLabel: '[ADD FACEBOOK URL]',
 
+  agencyProfilePdf: {
+    url: '/UppixMedia-Agency-Profile.pdf',
+    fileName: 'UppixMedia-Agency-Profile.pdf',
+    title: 'UppixMedia Agency Profile',
+    meta: '4-Page PDF · 377 KB',
+    description:
+      'Download or preview our client-ready agency deck covering our capabilities, 360° services, brand experience, growth approach, and commitment.',
+  },
+
   media: {
     heroVisual,
     aboutStudio,
@@ -92,12 +101,12 @@ export const SERVICES: ServiceItem[] = [
     description:
       'Reach the right audience and generate meaningful business opportunities.',
     includes: [
-      'Facebook & Instagram ads',
-      'Audience targeting',
-      'Campaign strategy',
-      'Lead generation campaigns',
-      'Retargeting',
-      'Ad performance optimization',
+      'Facebook & Instagram ads (Meta Ads)',
+      'Google Ads management',
+      'Lead generation & conversion campaigns',
+      'Audience research & retargeting',
+      'Pixel & Conversion API setup',
+      'A/B testing, ROAS & CPA reporting',
     ],
     icon: 'target',
   },
@@ -107,11 +116,11 @@ export const SERVICES: ServiceItem[] = [
     description:
       'Turn ideas into engaging videos that capture attention and build your brand.',
     includes: [
-      'Instagram Reels',
-      'Promotional videos',
-      'Business advertisements',
-      'Product videos',
-      'Short-form video editing',
+      'Cinematic Instagram Reels',
+      'Promotional & corporate videos',
+      'Product photography & videography',
+      'Podcast production & editing',
+      'YouTube content production',
     ],
     icon: 'film',
   },
@@ -149,14 +158,85 @@ export const SERVICES: ServiceItem[] = [
     description:
       'Build a recognizable brand that earns attention, trust, and customer confidence.',
     includes: [
-      'Brand positioning',
-      'Digital brand identity',
-      'Social media optimization',
-      'Online presence strategy',
+      'Brand positioning & identity development',
+      'Digital brand identity & social optimization',
+      'Posters, banners & outdoor ad creatives',
+      'Brochure design & business cards',
+      'Promotional marketing & print materials',
     ],
     icon: 'sparkles',
   },
 ]
+
+export const AGENCY_TRACK_RECORD = [
+  {
+    value: '₹50 LAKH+',
+    label: 'Marketing budgets managed',
+    sublabel: 'Cumulative; ₹5 million+',
+  },
+  {
+    value: '₹10–15 LAKH+',
+    label: 'Meta advertising spend executed',
+    sublabel: '₹1–1.5 million+',
+  },
+  {
+    value: 'MULTIPLE',
+    label: 'Brands',
+    sublabel: 'Across different industries',
+  },
+  {
+    value: 'INDIA +',
+    label: 'International',
+    sublabel: 'Client exposure & collaboration',
+  },
+]
+
+export const AGENCY_TRACK_RECORD_NOTE =
+  'Budget and ad spend figures are money invested in marketing. They are not client revenue or profit.'
+
+export const PRINTING_AND_BRANDING_ITEMS = [
+  'Brand Identity Development',
+  'Posters & Banners',
+  'Brochure Design & Printing',
+  'Business Cards',
+  'Outdoor Advertising Creatives',
+  'Promotional Marketing Materials',
+]
+
+export const CLIENT_EXPERIENCE_BRANDS = [
+  {
+    name: 'NYN Events',
+    sector: 'Event Management & Luxury Celebrations',
+  },
+  {
+    name: 'Jawed Habib Academy',
+    sector: 'Beauty, Hair & Professional Education',
+  },
+  {
+    name: 'Career With Abhishek',
+    sector: 'Education & Personal Branding',
+  },
+  {
+    name: 'Dhurandar Sir Career Point Academy',
+    sector: 'Education & Coaching',
+  },
+  {
+    name: 'Drone Bajar Marketplace',
+    sector: 'Marketplace & Agricultural Technology',
+  },
+  {
+    name: 'GTA Solar Solutions',
+    sector: 'Solar Energy & Business Marketing',
+  },
+]
+
+export const COMMITMENT_STATEMENT = {
+  heading: 'Our Commitment',
+  paragraphOne:
+    'Every business needs a customized growth strategy. We combine market research, compelling creative, intelligent advertising, and continuous optimization to help you reach your next stage of growth.',
+  paragraphTwo:
+    'We begin by listening: what you sell, who you want to reach, and what success means to you. The plan is built from those answers.',
+}
 
 export const DIFFERENTIATORS = [
   {

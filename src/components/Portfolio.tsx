@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import { ArrowUpRight, X } from 'lucide-react'
 import {
+  CLIENT_EXPERIENCE_BRANDS,
   PORTFOLIO_FILTERS,
   PORTFOLIO_PROJECTS,
   PortfolioProject,
@@ -49,6 +50,38 @@ export function Portfolio({ onOpenInquiry }: PortfolioProps) {
             </Reveal>
           </div>
         </div>
+
+        {/* Real Brand Experience Showcase (from UppixMedia Agency Profile PDF) */}
+        <Reveal delay={0.1} className="mt-10 pb-12 border-b border-[#3B0A75]/12">
+          <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-7">
+            <div>
+              <p className="text-[10px] font-semibold tracking-[0.2em] uppercase text-[#8B239E]">
+                Experience &amp; Sector Exposure
+              </p>
+              <h3 className="mt-1.5 font-display text-2xl sm:text-[28px] font-extrabold tracking-[-0.03em] text-[#140B21]">
+                Trusted to Build, Manage &amp; Grow Brands.
+              </h3>
+            </div>
+            <p className="text-[13px] text-[#5B5268] max-w-[44ch] leading-[1.55]">
+              Our experience spans events, beauty, education, marketplaces, and solar energy—tailoring
+              each strategy to the business.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            {CLIENT_EXPERIENCE_BRANDS.map((brand) => (
+              <div
+                key={brand.name}
+                className="border-l-[3px] border-[#8B239E] bg-[#F1ECF6]/80 px-5 py-4 hover:bg-[#F1ECF6] transition-colors"
+              >
+                <p className="font-display text-[17px] font-bold tracking-[-0.02em] text-[#140B21]">
+                  {brand.name}
+                </p>
+                <p className="mt-1 text-[13px] text-[#5B5268]">{brand.sector}</p>
+              </div>
+            ))}
+          </div>
+        </Reveal>
 
         {/* Category Filter Tabs */}
         <div
